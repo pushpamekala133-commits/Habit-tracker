@@ -1,0 +1,41 @@
+:root{
+  --bg:#f7f8fa; --card:#fff; --muted:#6b7280;
+  --accent1:#9be9a8; --accent2:#40c463; --accent3:#216e39; --none:#ebedf0;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI,Roboto,Arial; margin:0; background:var(--bg); color:#0f172a}
+.header{padding:18px 24px; background:linear-gradient(90deg,#fff,#f3f4f6); border-bottom:1px solid #e6e9ef}
+.header h1{margin:0 0 6px 0}
+.container{display:flex; gap:18px; padding:18px; max-width:1200px; margin:18px auto}
+.left{flex:1}
+.right{width:480px}
+.add-habit{display:flex; gap:8px; margin-bottom:12px}
+#habit-input{flex:1;padding:8px;border:1px solid #d1d5db;border-radius:6px}
+#add-habit-btn{padding:8px 12px;border-radius:6px;border:none;background:#111827;color:#fff}
+.habits-list{display:flex;flex-direction:column;gap:10px}
+.habit{background:var(--card);padding:10px;border-radius:8px;border:1px solid #e6e9ef;display:flex;flex-direction:column}
+.habit-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.habit-name{font-weight:600}
+.habit-actions{display:flex;gap:6px;align-items:center}
+.small-btn{padding:6px 8px;border-radius:6px;border:1px solid #ddd;background:#fff;cursor:pointer}
+.recent-days{display:flex;gap:4px;flex-wrap:wrap;margin-top:8px;max-height:120px;overflow:auto;padding-right:6px}
+.day-checkbox{width:22px;height:22px}
+.stats{background:var(--card);padding:12px;border-radius:8px;border:1px solid #e6e9ef;margin-bottom:12px}
+.heatmap{background:var(--card);padding:12px;border-radius:8px;border:1px solid #e6e9ef}
+.heatmap-container{display:flex;gap:12px;overflow:auto;padding:8px}
+.month{display:grid;grid-template-columns:repeat(7,14px);grid-auto-rows:14px;gap:4px}
+.month-label{text-align:center;font-size:12px;margin-bottom:6px;color:var(--muted)}
+.day-square{width:14px;height:14px;border-radius:3px;background:var(--none);cursor:pointer}
+.level-0{background:var(--none)}
+.level-1{background:var(--accent1)}
+.level-2{background:var(--accent2)}
+.level-3{background:var(--accent3)}
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(15,23,42,0.38)}
+.modal.hidden{display:none}
+.modal-body{background:#fff;padding:16px;border-radius:8px;min-width:320px;max-width:460px;position:relative}
+.modal-close{position:absolute;top:8px;right:8px;border:none;background:transparent;font-size:18px;cursor:pointer}
+.modal-habit{display:flex;align-items:center;justify-content:space-between;padding:6px 0;border-bottom:1px solid #f3f4f6}
+@media(max-width:900px){
+  .container{flex-direction:column}
+  .right{width:auto}
+}

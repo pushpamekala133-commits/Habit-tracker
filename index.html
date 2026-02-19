@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Habit Tracker — Calendar Heatmap</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Habit Tracker</h1>
+    <p>Track daily habits and view a 12-month heatmap of activity.</p>
+  </header>
+
+  <main class="container">
+    <section class="left">
+      <div class="add-habit">
+        <input id="habit-input" placeholder="Add habit (e.g., Study 2 hours)" />
+        <button id="add-habit-btn">Add Habit</button>
+      </div>
+
+      <div id="habits-list" class="habits-list"></div>
+    </section>
+
+    <section class="right">
+      <div class="stats" id="stats-panel">
+        <h2>Statistics</h2>
+        <ul>
+          <li><strong>Total habits:</strong> <span id="stat-total-habits">0</span></li>
+          <li><strong>Total completions:</strong> <span id="stat-total-completions">0</span></li>
+          <li><strong>Current streak:</strong> <span id="stat-current-streak">0</span></li>
+          <li><strong>Longest streak:</strong> <span id="stat-longest-streak">0</span></li>
+          <li><strong>Completion % (last 365d):</strong> <span id="stat-percent">0%</span></li>
+        </ul>
+      </div>
+
+      <div class="heatmap">
+        <h2>Calendar Heatmap (12 months)</h2>
+        <div id="heatmap-container" class="heatmap-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="day-modal" class="modal hidden">
+    <div class="modal-body">
+      <button id="modal-close" class="modal-close">✕</button>
+      <h3 id="modal-date">Date</h3>
+      <div id="modal-habits"></div>
+    </div>
+  </div>
+
+  <script src="js/storage.js"></script>
+  <script src="js/habits.js"></script>
+  <script src="js/calendar.js"></script>
+  <script src="js/stats.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
